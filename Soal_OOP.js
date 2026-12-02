@@ -28,6 +28,7 @@ class Person {
   // Tulis Code Disini
   constructor(name) {
     this.name = name;
+    this.bankAccount = null;
   }
 }
 
